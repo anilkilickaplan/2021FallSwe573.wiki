@@ -4,6 +4,6 @@ Activity types (AT): Research(R), Analysis(A), Documentation(D), Implementation(
 
 | Date | R | A | D | I | T | BF |Activity Content|
 | --- | --- |--- |--- |--- |--- | --- | --- |
-|11-17.10| 6  |  |  |  | | Github profile creation, editing, create an issue (assigned to myself); Wikidata API|
-|18-24.10 | 2 | 2 |  | I | ?  | ? 
+|11.10| 6  |  |  |  | | Github profile creation, editing, create an issue (assigned to myself); Wikidata API|
+|18.10 | 2 | 2 |  | I | ?  | ? 
 
