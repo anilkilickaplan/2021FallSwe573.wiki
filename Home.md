@@ -1,7 +1,7 @@
 Welcome to the 2021FallSwe573 wiki!
 
 ***
-The links below will redirect to corresponding Wiki pages. \
+The links below will redirect to corresponding Wiki pages. 
 
 
 **Analysis related links**
